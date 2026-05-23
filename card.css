@@ -1,0 +1,92 @@
+.card{
+   
+   
+     width: 200px;
+     height: auto;
+  margin: 0 auto;
+  padding: 24px 24px;
+  border: 2px solid var(--border);
+  border-radius: 18px;
+  background-color:rgb(190, 203, 223);
+  box-shadow: 0 14px 28px rgba(121, 155, 233, 0.08);
+  margin-top: 60px;
+
+
+}
+#x{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size:x-large;
+  color: #fff;
+}
+#y{
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size:x-large;
+  color: #fff;
+}
+
+:root {
+  --surface: #fff;
+  --border: #c2bebe;
+  --accent: #c0b9b9;
+  
+}
+
+.card Input{
+margin: 0 0 12px;
+padding: 5px 5px;
+margin-left: 10px;
+}
+.card Header{
+    text-align: center;
+}
+.card Button{
+    margin: 0 50px 12px;
+    padding: 2px 2px;
+background-color: #2563eb;
+color: white;
+width:150px;
+    border-radius: 18px;
+   margin-left: 30px;
+    
+}
+
+#a{
+     font-size: smaller;
+     
+}
+#b{
+     font-size: smaller;
+     
+}
+#c{
+     font-size: smaller;
+}
+#logo{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    background-color: #1a3775;
+    background-image: url('./istockphoto-1142192548-612x612.jpg');
+    background-size: cover;
+    
+    position: relative;
+    left:50px;
+    top: -70px;
+    opacity: 0.3;
+}
+#p1{
+  font-size: smaller;
+
+}
+#acc{
+  font-size: smaller;
+  width: 70%;
+  height: 50px;
+}
+
+
+
+
+
+
+
