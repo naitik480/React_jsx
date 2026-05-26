@@ -1,19 +1,20 @@
 //import logo from './logo.svg';
 //import './App.css';
-// import Button from './component/button';
-// import Card from './component/card';
-//  import Input from './component/input';
- import Login from './login';
- import Signup from './signup';
-//   import Header from './component/heading';
-//  import Para from './component/paragraph';
+
+//  import Login from './login';
+//  import Signup from './signup';
 // import Temperature from './temperature';
 //import Counter from './component/counter';
 // import Vdom from "./virtualDom";
+
+import Calculator from "./calculator/calculator";
+
 function App() {
   return (
     
     <>
+   
+   <Calculator/>
 
     {/* <Temperature/> */}
 
@@ -21,12 +22,12 @@ function App() {
 
 {/* <Counter/> */}
 
-<div>
+{/* <div>
 
   <Login/>
   <Signup/>
 
-</div>
+</div> */}
 
 
 
