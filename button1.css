@@ -1,7 +1,9 @@
 #a{
     padding: 22px;
     position:absolute;
-    top :90px;
+    top :94px;
+    background-color:red;
+    border-radius: 12px;
     
     
     
@@ -11,135 +13,171 @@
 #b{
     padding: 22px;
     position:absolute;
-    top :90px;
+    top :94px;
     margin-left: 55px;
+    background-color:red;
+    border-radius: 12px;
    
 }
 
 #c{
     padding: 22px;
     position:absolute;
-    top :90px;
+    top :94px;
     margin-left: 110px;
+    background-color:orange;
+    border-radius: 12px;
    
 }
 
 #d{
     padding: 22px;
     position:absolute;
-    top :90px;
+   top :94px;
     margin-left: 165px;
+    background-color:orange;
+    border-radius: 12px;
    
 }
 
 #e{
     padding: 22px;
     position:absolute;
-    top :147px;
+    top :151px;
+     background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #g{
     padding: 22px;
     position:absolute;
-    top :147px;
+    top :151px;
     margin-left: 55px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #h{
     padding: 22px;
     position:absolute;
-    top :147px;
+    top :151px;
     margin-left: 110px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #i{
     padding: 22px;
     position:absolute;
-    top :147px;
+    top :151px;
     margin-left: 165px;
+    background-color:orange;
+    border-radius: 12px;
    
 }
 
 #j{
     padding: 22px;
     position:absolute;
-    top :204px;
+    top :208px;
+     background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 #k{
     padding: 22px;
     position:absolute;
-    top :204px;
+    top :208px;
     margin-left: 55px;
+     background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 #l{
     padding: 22px;
     position:absolute;
-    top :204px;
+    top :208px;
     margin-left: 110px;
+     background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #m{
     padding: 22px;
     position:absolute;
-    top :204px;
+   top :208px;
     margin-left: 165px;
+     background-color:orange;
+    border-radius: 12px;
    
 }
 #n{
     padding: 22px;
     position:absolute;
-    top :260px;
+    top :264px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 #o{
     padding: 22px;
     position:absolute;
-    top :260px;
+    top :264px;
     margin-left: 55px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 #p{
     padding: 22px;
     position:absolute;
-    top :260px;
+    top :264px;
     margin-left: 110px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #q{
     padding: 22px;
     position:absolute;
-    top :260px;
+    top :264px;
     margin-left: 165px;
+    background-color:orange;
+    border-radius: 12px;
    
 }
 #r{
     padding: 22px;
     width: 104px;
     position:absolute;
-    top :317px;
+    top :321px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
     
    
 }
 #s{
     padding: 22px;
     position:absolute;
-    top :317px;
+    top :321px;
     margin-left: 110px;
+    background-color:rgb(67, 67, 87);
+    border-radius: 12px;
    
 }
 
 #t{
     padding: 22px;
     position:absolute;
-    top :317px;
+   top :321px;
     margin-left: 165px;
+    background-color:rgb(119, 241, 119);
+    border-radius: 12px;
    
 }
 
