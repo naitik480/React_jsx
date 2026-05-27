@@ -1,7 +1,12 @@
 #f{
-    padding: 20px;
-    margin-right: 50px;
+    height: 70px;
+    width: 205px;
     position: absolute;
     border-radius: 10px;
-    background-color: black;
+    background-color: #000000;
+    text-align: right;
+    color: white;
+    font-size: 30px;
+   
+
 }

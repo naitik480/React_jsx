@@ -11,27 +11,27 @@ const Calculator = () =>{
 
         <Card id='cal' >
           
-            <Input id='f' type='number' text='0'/>
+            <Input id='f' type='text' text='0'/>
 
-            <Button id='a' text='AC' value=''/>
-            <Button id='b' text='DEL' value='' />
-            <Button id='c' text='%' value=''/>
-            <Button id='d' text='+' value=''/>
-            <Button id='e' text='7' value=''/>
-            <Button id='g' text='8' value=''/>
-            <Button id='h' text='9' value='' />
-            <Button id='i' text='*' value=''/>
-            <Button id='j' text='4' value=''/>
-            <Button id='k' text='5' value=''/>
-            <Button id='l' text='6' value=''/>
-            <Button id='m' text='-' value='' />
-            <Button id='n' text='1' value=''/>
-            <Button id='o' text='2' value=''/>
-            <Button id='p' text='3' value=''/>
-            <Button id='q' text='+' value=''/>
-            <Button id='r' text='0' value='' />
-            <Button id='s' text='.' value=''/>
-            <Button id='t' text='=' value=''/>
+            <Button id='a' text='AC' />
+            <Button id='b' text='DEL' />
+            <Button id='c' text='%' />
+            <Button id='d' text='÷' />
+            <Button id='e' text='7' />
+            <Button id='g' text='8' />
+            <Button id='h' text='9'  />
+            <Button id='i' text='*' />
+            <Button id='j' text='4' />
+            <Button id='k' text='5' />
+            <Button id='l' text='6' />
+            <Button id='m' text='-'  />
+            <Button id='n' text='1' />
+            <Button id='o' text='2' />
+            <Button id='p' text='3' />
+            <Button id='q' text='+' />
+            <Button id='r' text='0'  />
+            <Button id='s' text='.' />
+            <Button id='t' text='=' />
            
 
 
