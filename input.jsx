@@ -1,3 +1,4 @@
-const Input = (props) => <><br/><input type={props.type} placeholder={props.text}/></>;
+import './input.css';
+const Input = (props) => <input type={props.type} id={props.id} placeholder={props.text}/>
 
 export default Input;

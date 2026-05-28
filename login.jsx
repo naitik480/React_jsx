@@ -1,26 +1,26 @@
-import Card from './component/card';
-import Input from './component/input';
-import Button from './component/button';
-import Header from './component/heading';
-import Para from './component/paragraph';
+import Card from './card';
+import Input from './input';
+import Button from './button';
+import Header from './heading';
+import Para from './paragraph';
 
 
 const Login =() =>{
     return(
-<div className='container'>
 
-        <Card class='Login'>
 
-         <div id='logo'>
+        <Card id='login'>
 
-         </div>
+         {/* <div id='logo'>
 
-            <header id='x'>LOGIN</header>
+         </div> */}
+
+            <Header id='x'text='LOGIN'></Header>
 
        
-       <Input type='text' text="👤Username"/>
-        <Input type='password' text="🔒password"/>
-        <Input type='checkbox'/>
+       <Input id='u' type='text' text="👤Username"/>
+        <Input  id='p' type='password' text="🔒password"/>
+        <Input  id='c' type='checkbox'/>
         <para id='a'>Remember me</para>
       
     
@@ -29,7 +29,7 @@ const Login =() =>{
        
        
 
-        <para id='b'><a href=''>Forgot Username/Password?</a></para>
+        <para id='b'>Forgot Username/Password?</para>
 
 
 
@@ -37,7 +37,7 @@ const Login =() =>{
 
         </Card>
 
-</div>
+
 
 
 
